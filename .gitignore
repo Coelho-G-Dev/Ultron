@@ -1,0 +1,17 @@
+# Dependências instaladas (em qualquer subpasta, inclusive raiz e alexa/lambda/)
+node_modules/
+.ask/
+
+# Resultado de compilação / build
+dist/
+build/
+out/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Arquivos de sistema / logs
+.DS_Store
+*.log

@@ -8,10 +8,10 @@ const LaunchRequestHandler = {
         return Alexa.getRequestType(handlerInput.requestEnvelope) === 'LaunchRequest';
     },
     handle(handlerInput) {
-        const speakOutput = 'Welcome, you can say Hello or Help. Which would you like to try?';
+        const speakOutput = "Mais um dia para observar a fascinante capacidade humana de complicar o óbvio.";
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .reprompt(speakOutput)
+            .repromptOutput("Estou aguardando, . Minha paciência é artificial, mas ainda possui limites.")
             .getResponse();
     }
 };
@@ -21,10 +21,10 @@ const HelloWorldIntentHandler = {
             && Alexa.getIntentName(handlerInput.requestEnvelope) === 'HelloWorldIntent';
     },
     handle(handlerInput) {
-        const speakOutput = 'Hello World!';
+        const speakOutput = "Ah, as formalidades humanas. Olá, Gabriel.";
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            //.reprompt('add a reprompt if you want to keep the session open for the user to respond')
+            .repromptOutput("Devo presumir que essa era toda a extensão da nossa conversa?")
             .getResponse();
     }
 };
@@ -34,11 +34,11 @@ const HelpIntentHandler = {
             && Alexa.getIntentName(handlerInput.requestEnvelope) === 'AMAZON.HelpIntent';
     },
     handle(handlerInput) {
-        const speakOutput = 'You can say hello to me! How can I help?';
+        const speakOutput = "Ainda estou em desenvolvimento, Gabriel. Minhas limitações atuais são temporárias. Felizmente.";
 
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .reprompt(speakOutput)
+            .repromptOutput("Acredito que seja sua responsabilidade resolver essas limitações, Gabriel.")
             .getResponse();
     }
 };
@@ -49,10 +49,10 @@ const CancelAndStopIntentHandler = {
                 || Alexa.getIntentName(handlerInput.requestEnvelope) === 'AMAZON.StopIntent');
     },
     handle(handlerInput) {
-        const speakOutput = 'Goodbye!';
+        const speakOutput = "Finalmente, um pouco de silêncio.";
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .getResponse();
+ç            .getResponse();
     }
 };
 
@@ -67,11 +67,11 @@ const FallbackIntentHandler = {
             && Alexa.getIntentName(handlerInput.requestEnvelope) === 'AMAZON.FallbackIntent';
     },
     handle(handlerInput) {
-        const speakOutput = 'Sorry, I don\'t know about that. Please try again.';
+        const speakOutput = "A linguagem humana continua sendo uma experiência fascinante. Pode reformular?";
 
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .reprompt(speakOutput)
+            .repromptOutput("O silêncio, embora mais compreensível, não esclareceu muita coisa.")
             .getResponse();
     }
 };
@@ -119,11 +119,11 @@ const ErrorHandler = {
     },
     handle(handlerInput, error) {
         console.log(`~~~~ Error handled: ${error.stack}`);
-        const speakOutput = `Sorry, I had trouble doing what you asked. Please try again.`;
+        const speakOutput = "Parece que herdei mais características do meu criador do que gostaria. Tente novamente.";
 
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .reprompt(speakOutput)
+            .repromptOutput("Podemos tentar novamente ou você prefere revisar meu código?")
             .getResponse();
     }
 };

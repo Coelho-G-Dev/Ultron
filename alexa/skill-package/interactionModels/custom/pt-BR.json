@@ -1,7 +1,7 @@
 {
     "interactionModel": {
         "languageModel": {
-            "invocationName": "Ultron",
+            "invocationName": "ultron",
             "intents": [
                 {
                     "name": "AMAZON.CancelIntent",
@@ -19,9 +19,9 @@
                     "name": "HelloWorldIntent",
                     "slots": [],
                     "samples": [
-                        "olá",
+                        "bom dia",
                         "oi",
-                        "oi, tudo bem ?"
+                        "boa noite"
                     ]
                 },
                 {

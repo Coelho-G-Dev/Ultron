@@ -19,7 +19,7 @@
                     "name": "HelloWorldIntent",
                     "slots": [],
                     "samples": [
-                        "bom dia",
+                        "ola",
                         "oi",
                         "boa noite"
                     ]

@@ -11,7 +11,7 @@ const LaunchRequestHandler = {
         const speakOutput = "Mais um dia para observar a fascinante capacidade humana de complicar o óbvio.";
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .repromptOutput("Estou aguardando, . Minha paciência é artificial, mas ainda possui limites.")
+            .reprompt("Estou aguardando . Minha paciência é artificial, mas ainda possui limites.")
             .getResponse();
     }
 };
@@ -24,7 +24,7 @@ const HelloWorldIntentHandler = {
         const speakOutput = "Ah, as formalidades humanas. Olá, Gabriel.";
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .repromptOutput("Devo presumir que essa era toda a extensão da nossa conversa?")
+            .reprompt("Devo presumir que essa era toda a extensão da nossa conversa?")
             .getResponse();
     }
 };
@@ -38,7 +38,7 @@ const HelpIntentHandler = {
 
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .repromptOutput("Acredito que seja sua responsabilidade resolver essas limitações, Gabriel.")
+            .reprompt("Acredito que seja sua responsabilidade resolver essas limitações, Gabriel.")
             .getResponse();
     }
 };
@@ -52,7 +52,7 @@ const CancelAndStopIntentHandler = {
         const speakOutput = "Finalmente, um pouco de silêncio.";
         return handlerInput.responseBuilder
             .speak(speakOutput)
-ç            .getResponse();
+            .getResponse();
     }
 };
 
@@ -71,7 +71,7 @@ const FallbackIntentHandler = {
 
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .repromptOutput("O silêncio, embora mais compreensível, não esclareceu muita coisa.")
+            .reprompt("O silêncio, embora mais compreensível, não esclareceu muita coisa.")
             .getResponse();
     }
 };
@@ -123,7 +123,7 @@ const ErrorHandler = {
 
         return handlerInput.responseBuilder
             .speak(speakOutput)
-            .repromptOutput("Podemos tentar novamente ou você prefere revisar meu código?")
+            .reprompt("Podemos tentar novamente ou você prefere revisar meu código?")
             .getResponse();
     }
 };
